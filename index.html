@@ -1,1 +1,233 @@
-KEMET
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KEMET | ملابس مستوحاة من مصر القديمة</title>
+<meta name="description" content="KEMET — ملابس مستوحاة من مصر القديمة. تشرت وهودي، مقاسات S لـ XL، الدفع كاش عند الاستلام والشحن لكل المحافظات.">
+<meta name="theme-color" content="#0b0b0b">
+<meta property="og:title" content="KEMET | ملابس مستوحاة من مصر القديمة">
+<meta property="og:description" content="تشرت وهودي مستوحاة من مصر القديمة. الدفع كاش عند الاستلام، والشحن لكل المحافظات.">
+<meta property="og:image" content="images/logo.png">
+<meta property="og:type" content="website">
+<link rel="icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0b0b0b;
+    --card:#101010;
+    --gold:#dcad53;
+    --gold-deep:#c99a3f;
+    --ink:#f2eee4;
+    --muted:#a79e8d;
+    --dim:#8b8375;
+    --line:rgba(220,173,83,.22);
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:'Tajawal','Segoe UI',Tahoma,sans-serif;
+    font-weight:400;
+    line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+
+  /* ---------- hero ---------- */
+  .hero{padding:58px 0 34px;text-align:center}
+  .hero .logo{width:min(360px,68vw);height:auto;margin:0 auto}
+  .hero .tagline{
+    margin:22px 0 0;
+    font-size:1.08rem;
+    font-weight:500;
+    color:#cfc3a8;
+    letter-spacing:.01em;
+  }
+  .rule{
+    height:1px;
+    border:0;
+    margin:0;
+    background:linear-gradient(90deg,transparent,rgba(220,173,83,.55),transparent);
+  }
+
+  /* ---------- products ---------- */
+  .products{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:22px;
+    padding:40px 0 8px;
+  }
+  @media (min-width:720px){
+    .products{grid-template-columns:1fr 1fr;gap:26px}
+  }
+  .card{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:16px;
+    padding:14px 14px 18px;
+  }
+  .shots{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .shots figure{margin:0}
+  .shots img{
+    width:100%;
+    height:auto;
+    aspect-ratio:1/1;
+    object-fit:cover;
+    border-radius:10px;
+    background:#161616;
+  }
+  .shots figcaption{
+    margin-top:6px;
+    text-align:center;
+    font-size:.72rem;
+    color:var(--dim);
+    letter-spacing:.04em;
+  }
+  .card h2{
+    margin:16px 0 2px;
+    font-size:1.14rem;
+    font-weight:700;
+    letter-spacing:.01em;
+  }
+  .price{
+    margin:0;
+    color:var(--gold);
+    font-weight:900;
+    font-size:1.28rem;
+  }
+  .sizes{
+    margin:2px 0 16px;
+    font-size:.86rem;
+    color:var(--muted);
+  }
+  .order{
+    display:block;
+    text-align:center;
+    text-decoration:none;
+    background:linear-gradient(180deg,#e8bf68,var(--gold-deep));
+    color:#14110b;
+    font-weight:900;
+    font-size:1rem;
+    padding:13px 16px;
+    border-radius:999px;
+    transition:filter .15s ease,transform .05s ease;
+  }
+  .order:hover{filter:brightness(1.07)}
+  .order:active{transform:translateY(1px)}
+
+  /* ---------- note ---------- */
+  .note{
+    margin:44px 0 0;
+    padding:26px 0 0;
+    border-top:1px solid var(--line);
+    text-align:center;
+    color:#bdb2a0;
+    font-size:.98rem;
+  }
+
+  /* ---------- footer ---------- */
+  footer{
+    padding:34px 0 48px;
+    text-align:center;
+    color:#6f6759;
+    font-size:.76rem;
+    letter-spacing:.34em;
+  }
+</style>
+</head>
+<body>
+
+<header class="hero wrap">
+  <img class="logo" src="images/logo.png" alt="KEMET" width="831" height="464">
+  <p class="tagline">ملابس مستوحاة من مصر القديمة</p>
+</header>
+<hr class="rule">
+
+<main class="wrap">
+
+  <section class="products" aria-label="المنتجات">
+
+    <article class="card">
+      <div class="shots">
+        <figure>
+          <img src="images/tee-black-front.jpg" alt="تشرت أسود — الوش الأمامي" width="900" height="900" loading="eager">
+          <figcaption>أمامي</figcaption>
+        </figure>
+        <figure>
+          <img src="images/tee-black-back.jpg" alt="تشرت أسود — الضهر" width="900" height="900" loading="lazy">
+          <figcaption>خلفي</figcaption>
+        </figure>
+      </div>
+      <h2>تشرت أسود</h2>
+      <p class="price">٥٩٩ جنيه</p>
+      <p class="sizes">المقاسات: S – XL</p>
+      <a class="order" href="https://wa.me/201270942250?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20KEMET%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%AA%D8%B4%D8%B1%D8%AA%20%D8%A3%D8%B3%D9%88%D8%AF%20%E2%80%94%20%D9%A5%D9%A9%D9%A9%20%D8%AC%D9%86%D9%8A%D9%87.%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%3A%20" target="_blank" rel="noopener">اطلب على واتساب</a>
+    </article>
+
+    <article class="card">
+      <div class="shots">
+        <figure>
+          <img src="images/tee-white-front.jpg" alt="تشرت أبيض — الوش الأمامي" width="900" height="900" loading="lazy">
+          <figcaption>أمامي</figcaption>
+        </figure>
+        <figure>
+          <img src="images/tee-white-back.jpg" alt="تشرت أبيض — الضهر" width="900" height="900" loading="lazy">
+          <figcaption>خلفي</figcaption>
+        </figure>
+      </div>
+      <h2>تشرت أبيض</h2>
+      <p class="price">٥٩٩ جنيه</p>
+      <p class="sizes">المقاسات: S – XL</p>
+      <a class="order" href="https://wa.me/201270942250?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20KEMET%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%AA%D8%B4%D8%B1%D8%AA%20%D8%A3%D8%A8%D9%8A%D8%B6%20%E2%80%94%20%D9%A5%D9%A9%D9%A9%20%D8%AC%D9%86%D9%8A%D9%87.%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%3A%20" target="_blank" rel="noopener">اطلب على واتساب</a>
+    </article>
+
+    <article class="card">
+      <div class="shots">
+        <figure>
+          <img src="images/hoodie-black-front.jpg" alt="هودي أسود — الوش الأمامي" width="900" height="900" loading="lazy">
+          <figcaption>أمامي</figcaption>
+        </figure>
+        <figure>
+          <img src="images/hoodie-black-back.jpg" alt="هودي أسود — الضهر" width="900" height="900" loading="lazy">
+          <figcaption>خلفي</figcaption>
+        </figure>
+      </div>
+      <h2>هودي أسود</h2>
+      <p class="price">٧٩٩ جنيه</p>
+      <p class="sizes">المقاسات: S – XL</p>
+      <a class="order" href="https://wa.me/201270942250?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20KEMET%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D9%87%D9%88%D8%AF%D9%8A%20%D8%A3%D8%B3%D9%88%D8%AF%20%E2%80%94%20%D9%A7%D9%A9%D9%A9%20%D8%AC%D9%86%D9%8A%D9%87.%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%3A%20" target="_blank" rel="noopener">اطلب على واتساب</a>
+    </article>
+
+    <article class="card">
+      <div class="shots">
+        <figure>
+          <img src="images/hoodie-white-front.jpg" alt="هودي أبيض — الوش الأمامي" width="900" height="900" loading="lazy">
+          <figcaption>أمامي</figcaption>
+        </figure>
+        <figure>
+          <img src="images/hoodie-white-back.jpg" alt="هودي أبيض — الضهر" width="900" height="900" loading="lazy">
+          <figcaption>خلفي</figcaption>
+        </figure>
+      </div>
+      <h2>هودي أبيض</h2>
+      <p class="price">٧٩٩ جنيه</p>
+      <p class="sizes">المقاسات: S – XL</p>
+      <a class="order" href="https://wa.me/201270942250?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20KEMET%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D9%87%D9%88%D8%AF%D9%8A%20%D8%A3%D8%A8%D9%8A%D8%B6%20%E2%80%94%20%D9%A7%D9%A9%D9%A9%20%D8%AC%D9%86%D9%8A%D9%87.%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%3A%20" target="_blank" rel="noopener">اطلب على واتساب</a>
+    </article>
+
+  </section>
+
+  <p class="note">الدفع كاش عند الاستلام، والشحن لكل المحافظات</p>
+
+</main>
+
+<footer>KEMET</footer>
+
+</body>
+</html>
