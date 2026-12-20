@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KEMET | ملابس مستوحاة من مصر القديمة</title>
-<meta name="description" content="KEMET — ملابس مستوحاة من مصر القديمة. تشرت وهودي، مقاسات S لـ XL، الدفع كاش عند الاستلام والشحن لكل المحافظات.">
+<meta name="description" content="KEMET — ملابس وإكسسوارات ومجات مستوحاة من مصر القديمة. تشرت وهودي وسويت بانس، باكيت هات وتوتة ومجات، الدفع كاش عند الاستلام والشحن لكل المحافظات.">
 <meta name="theme-color" content="#0b0b0b">
 <meta property="og:title" content="KEMET | ملابس مستوحاة من مصر القديمة">
-<meta property="og:description" content="تشرت وهودي مستوحاة من مصر القديمة. الدفع كاش عند الاستلام، والشحن لكل المحافظات.">
+<meta property="og:description" content="ملابس وإكسسوارات ومجات مستوحاة من مصر القديمة. الدفع كاش عند الاستلام، والشحن لكل المحافظات.">
 <meta property="og:image" content="images/logo.png">
 <meta property="og:type" content="website">
 <link rel="icon" href="images/logo.png">
@@ -56,12 +56,29 @@
     background:linear-gradient(90deg,transparent,rgba(220,173,83,.55),transparent);
   }
 
+  /* ---------- categories ---------- */
+  .cat{padding:34px 0 0}
+  .cat-title{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    margin:0 0 18px;
+    font-size:1.02rem;
+    font-weight:700;
+    color:var(--gold);
+  }
+  .cat-title::after{
+    content:"";
+    flex:1;
+    height:1px;
+    background:var(--line);
+  }
+
   /* ---------- products ---------- */
   .products{
     display:grid;
     grid-template-columns:1fr;
     gap:22px;
-    padding:40px 0 8px;
   }
   @media (min-width:720px){
     .products{grid-template-columns:1fr 1fr;gap:26px}
@@ -73,6 +90,8 @@
     padding:14px 14px 18px;
   }
   .shots{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .shots--one{grid-template-columns:1fr}
+  .shots--one img{max-width:78%;margin:0 auto}
   .shots figure{margin:0}
   .shots img{
     width:100%;
@@ -89,7 +108,7 @@
     color:var(--dim);
     letter-spacing:.04em;
   }
-  .card h2{
+  .card h3{
     margin:16px 0 2px;
     font-size:1.14rem;
     font-weight:700;
@@ -119,6 +138,7 @@
     font-size:.86rem;
     color:var(--muted);
   }
+  .card > .order{margin-top:4px}
   .order{
     display:block;
     text-align:center;
@@ -164,8 +184,9 @@
 
 <main class="wrap">
 
-  <section class="products" aria-label="المنتجات">
-
+  <section class="cat" aria-labelledby="cat-clothes">
+    <h2 class="cat-title" id="cat-clothes">ملابس</h2>
+    <div class="products">
     <article class="card">
       <div class="shots">
         <figure>
@@ -177,12 +198,11 @@
           <figcaption>خلفي</figcaption>
         </figure>
       </div>
-      <h2>تشرت أسود</h2>
+      <h3>تشرت أسود</h3>
       <p class="price">٥٩٩ جنيه <span class="exship">من غير الشحن</span></p>
       <p class="sizes">المقاسات: S – XL</p>
       <a class="order" href="https://wa.me/201270942250?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20KEMET%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%AA%D8%B4%D8%B1%D8%AA%20%D8%A3%D8%B3%D9%88%D8%AF%20%E2%80%94%20%D9%A5%D9%A9%D9%A9%20%D8%AC%D9%86%D9%8A%D9%87.%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%3A%20" target="_blank" rel="noopener">اطلب على واتساب</a>
     </article>
-
     <article class="card">
       <div class="shots">
         <figure>
@@ -194,12 +214,11 @@
           <figcaption>خلفي</figcaption>
         </figure>
       </div>
-      <h2>تشرت أبيض</h2>
+      <h3>تشرت أبيض</h3>
       <p class="price">٥٩٩ جنيه <span class="exship">من غير الشحن</span></p>
       <p class="sizes">المقاسات: S – XL</p>
       <a class="order" href="https://wa.me/201270942250?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20KEMET%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%AA%D8%B4%D8%B1%D8%AA%20%D8%A3%D8%A8%D9%8A%D8%B6%20%E2%80%94%20%D9%A5%D9%A9%D9%A9%20%D8%AC%D9%86%D9%8A%D9%87.%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%3A%20" target="_blank" rel="noopener">اطلب على واتساب</a>
     </article>
-
     <article class="card">
       <div class="shots">
         <figure>
@@ -211,13 +230,12 @@
           <figcaption>خلفي</figcaption>
         </figure>
       </div>
-      <h2>هودي أسود</h2>
+      <h3>هودي أسود</h3>
       <p class="price">٧٩٩ جنيه <span class="exship">من غير الشحن</span></p>
       <p class="sizes">المقاسات: S – XL</p>
       <p class="designs">٥ تصاميم للضهر — تختارها على واتساب</p>
       <a class="order" href="https://wa.me/201270942250?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20KEMET%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D9%87%D9%88%D8%AF%D9%8A%20%D8%A3%D8%B3%D9%88%D8%AF%20%E2%80%94%20%D9%A7%D9%A9%D9%A9%20%D8%AC%D9%86%D9%8A%D9%87.%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D9%88%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85%3A%20" target="_blank" rel="noopener">اطلب على واتساب</a>
     </article>
-
     <article class="card">
       <div class="shots">
         <figure>
@@ -229,13 +247,74 @@
           <figcaption>خلفي</figcaption>
         </figure>
       </div>
-      <h2>هودي أبيض</h2>
+      <h3>هودي أبيض</h3>
       <p class="price">٧٩٩ جنيه <span class="exship">من غير الشحن</span></p>
       <p class="sizes">المقاسات: S – XL</p>
       <p class="designs">٥ تصاميم للضهر — تختارها على واتساب</p>
       <a class="order" href="https://wa.me/201270942250?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20KEMET%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D9%87%D9%88%D8%AF%D9%8A%20%D8%A3%D8%A8%D9%8A%D8%B6%20%E2%80%94%20%D9%A7%D9%A9%D9%A9%20%D8%AC%D9%86%D9%8A%D9%87.%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D9%88%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85%3A%20" target="_blank" rel="noopener">اطلب على واتساب</a>
     </article>
+    <article class="card">
+      <div class="shots shots--one">
+        <figure>
+          <img src="images/sweatpants.jpg" alt="سويت بانس KEMET" width="900" height="900" loading="lazy">
+          <figcaption>سويت بانس</figcaption>
+        </figure>
+      </div>
+      <h3>سويت بانس</h3>
+      <p class="price">٧٤٩ جنيه <span class="exship">من غير الشحن</span></p>
+      <a class="order" href="https://wa.me/201270942250?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20KEMET%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%B3%D9%88%D9%8A%D8%AA%20%D8%A8%D8%A7%D9%86%D8%B3%20%E2%80%94%20%D9%A7%D9%A4%D9%A9%20%D8%AC%D9%86%D9%8A%D9%87.%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%3A%20" target="_blank" rel="noopener">اطلب على واتساب</a>
+    </article>
+    </div>
+  </section>
 
+  <section class="cat" aria-labelledby="cat-accessories">
+    <h2 class="cat-title" id="cat-accessories">إكسسوارات</h2>
+    <div class="products">
+    <article class="card">
+      <div class="shots">
+        <figure>
+          <img src="images/bucket-hat-black.jpg" alt="باكيت هات أسود KEMET" width="900" height="900" loading="eager">
+          <figcaption>أسود</figcaption>
+        </figure>
+        <figure>
+          <img src="images/bucket-hat-white.jpg" alt="باكيت هات أبيض KEMET" width="900" height="900" loading="lazy">
+          <figcaption>أبيض</figcaption>
+        </figure>
+      </div>
+      <h3>باكيت هات</h3>
+      <p class="price">٢٤٩ جنيه <span class="exship">من غير الشحن</span></p>
+      <a class="order" href="https://wa.me/201270942250?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20KEMET%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%A8%D8%A7%D9%83%D9%8A%D8%AA%20%D9%87%D8%A7%D8%AA%20%E2%80%94%20%D9%A2%D9%A4%D9%A9%20%D8%AC%D9%86%D9%8A%D9%87.%20%D8%A7%D9%84%D9%84%D9%88%D9%86%3A%20" target="_blank" rel="noopener">اطلب على واتساب</a>
+    </article>
+    <article class="card">
+      <div class="shots shots--one">
+        <figure>
+          <img src="images/tote.jpg" alt="توتة KEMET" width="900" height="900" loading="lazy">
+          <figcaption>توتة</figcaption>
+        </figure>
+      </div>
+      <h3>توتة</h3>
+      <p class="price">١٩٩ جنيه <span class="exship">من غير الشحن</span></p>
+      <a class="order" href="https://wa.me/201270942250?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20KEMET%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%AA%D9%88%D8%AA%D8%A9%20%E2%80%94%20%D9%A1%D9%A9%D9%A9%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener">اطلب على واتساب</a>
+    </article>
+    </div>
+  </section>
+
+  <section class="cat" aria-labelledby="cat-mugs">
+    <h2 class="cat-title" id="cat-mugs">مجات</h2>
+    <div class="products">
+    <article class="card">
+      <div class="shots shots--one">
+        <figure>
+          <img src="images/mug-eye.jpg" alt="مج KEMET بتصميم عين حورس" width="900" height="900" loading="eager">
+          <figcaption>عين حورس</figcaption>
+        </figure>
+      </div>
+      <h3>مج</h3>
+      <p class="price">٢٤٩ جنيه <span class="exship">من غير الشحن</span></p>
+      <p class="designs">٥ تصاميم — تختارها على واتساب</p>
+      <a class="order" href="https://wa.me/201270942250?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20KEMET%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D9%85%D8%AC%20%E2%80%94%20%D9%A2%D9%A4%D9%A9%20%D8%AC%D9%86%D9%8A%D9%87.%20%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85%3A%20" target="_blank" rel="noopener">اطلب على واتساب</a>
+    </article>
+    </div>
   </section>
 
   <p class="note">الدفع كاش عند الاستلام. الشحن بيتحسب حسب المحافظة، وبنشحن لكل المحافظات.</p>
